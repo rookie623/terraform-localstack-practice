@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplantest
+crash.log
+crash.*.log
+
+# Variables con datos sensibles (si algún día las usás)
+*.tfvars
+*.tfvars.json
+
+# Vim
+*~
+.*.un~
+*.swp
+*.swo
+
+# Archivos de prueba que usamos para testear S3
+archivo*.txt
